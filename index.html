@@ -5,8 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Expecta D.M. · Arte por encargo. Piezas únicas hechas a mano: figuras de fimo Art Toys e ilustraciones personalizadas a tinta y acuarela.">
-  <title>Expecta D.M. · Arte por encargo</title>
+    content="Ilustración original a tinta y acuarela, retratos por encargo, art toys de fimo y maquetas hechas a mano en Granada. Obras únicas firmadas por Expecta D.M.">
+  <title>Expecta Creaciones · Ilustración y arte por encargo en Granada</title>
 
   <!-- Google Fonts: Cormorant Garamond y Lato -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,7 +28,10 @@
   <!-- Navegación principal -->
   <nav class="nav-barra" aria-label="Navegación principal">
     <div class="contenedor nav-interior">
-      <a href="#inicio" class="nav-logo">Expecta D.M.</a>
+      <a href="#inicio" class="nav-logo">
+        <img src="img/marca/firma-expecta.svg" alt="Expecta D.M." width="2125" height="593" class="nav-firma">
+        <span class="nav-submarca">Creaciones</span>
+      </a>
       <ul class="nav-enlaces">
         <li><a href="#categorias">Categorías</a></li>
         <li><a href="#galeria">Galería</a></li>
@@ -39,15 +42,25 @@
     </div>
   </nav>
 
-  <!-- 1. Cabecera (Hero): Sin foto, fondo papel con manchas de acuarela en añil y lavanda -->
+  <!-- 1. Cabecera (Hero): collage de fondo que, al entrar, se forma con trozos de revista rasgados que se pegan uno a uno -->
   <header class="hero" id="inicio">
-    <div class="hero-fondo-acuarela" aria-hidden="true">
-      <div class="mancha mancha-hero-anil"></div>
-      <div class="mancha mancha-hero-lavanda"></div>
-      <div class="mancha mancha-hero-oro"></div>
+    <div class="hero-trozos" aria-hidden="true">
+      <div class="trozo trozo-1"><i></i></div>
+      <div class="trozo trozo-2"><i></i></div>
+      <div class="trozo trozo-3"><i></i></div>
+      <div class="trozo trozo-4"><i></i></div>
+      <div class="trozo trozo-5"><i></i></div>
+      <div class="trozo trozo-6"><i></i></div>
+      <div class="trozo trozo-7"><i></i></div>
+      <div class="trozo trozo-8"><i></i></div>
+      <div class="trozo trozo-9"><i></i></div>
+      <div class="trozo trozo-10"><i></i></div>
+      <div class="trozo trozo-11"><i></i></div>
+      <div class="trozo trozo-12"><i></i></div>
     </div>
     <div class="contenedor hero-contenido">
-      <span class="hero-marca">Expecta D.M. · Arte por encargo</span>
+      <img src="img/marca/firma-expecta.svg" alt="Expecta D.M." width="2125" height="593" class="hero-firma">
+      <span class="hero-submarca">Creaciones</span>
       <h1 class="hero-titulo">Piezas únicas, hechas a mano para ti</h1>
       <div class="hero-acciones">
         <a href="#" id="hero-btn-wa" target="_blank" rel="noopener noreferrer" class="boton boton-primario">
@@ -71,12 +84,13 @@
 
     <hr class="separador-fino" aria-hidden="true">
 
-    <!-- 3. Galería interactiva con filtros y visor -->
+    <!-- 3. Galería interactiva con visor -->
     <section class="seccion-galeria contenedor" id="galeria" aria-labelledby="titulo-galeria">
       <div class="seccion-encabezado">
         <h2 class="seccion-titulo" id="titulo-galeria">Galería de trabajos</h2>
         <p class="seccion-subtitulo">Selección de piezas y encargos realizados. Pulsa en cualquiera para verla en
           detalle.</p>
+        <p class="seccion-subtitulo galeria-nota">Cada obra es original y única: cuando se vende, no hay copias.</p>
       </div>
 
       <!-- Cuadrícula de obras (una tarjeta por categoría, generada por js/app.js) -->
@@ -89,9 +103,6 @@
 
     <!-- 4. Cómo funciona (3 pasos) -->
     <section class="seccion-proceso" id="como-funciona" aria-labelledby="titulo-proceso">
-      <div class="seccion-fondo-acuarela" aria-hidden="true">
-        <div class="mancha mancha-proceso"></div>
-      </div>
       <div class="contenedor">
         <div class="seccion-encabezado">
           <h2 class="seccion-titulo" id="titulo-proceso">Cómo funciona</h2>
@@ -123,9 +134,6 @@
 
     <!-- 5. Sobre mí (Texto oficial artesanal con fotografía) -->
     <section class="seccion-sobre-mi" id="sobre-mi" aria-labelledby="titulo-sobre-mi">
-      <div class="seccion-fondo-acuarela" aria-hidden="true">
-        <div class="mancha mancha-sobre-mi"></div>
-      </div>
       <div class="contenedor">
         <div class="sobre-mi-layout">
           <div class="sobre-mi-foto-wrap">

@@ -305,9 +305,47 @@
       descEl.className = "trabajo-desc";
       descEl.textContent = fotosPlanas[0].trabajo.descripcion;
 
+      const ventaEl = document.createElement("div");
+      ventaEl.className = "trabajo-venta";
+
+      const actualizarVenta = (trabajo) => {
+        ventaEl.innerHTML = "";
+        if (trabajo.estado === "disponible") {
+          ventaEl.hidden = false;
+          if (typeof trabajo.precio === "number") {
+            const precioEl = document.createElement("span");
+            precioEl.className = "trabajo-precio";
+            precioEl.textContent = `${trabajo.precio}\u00A0€`;
+            ventaEl.appendChild(precioEl);
+          }
+          const btnQuiero = document.createElement("a");
+          btnQuiero.className = "boton boton-primario trabajo-btn-quiero";
+          btnQuiero.target = "_blank";
+          btnQuiero.rel = "noopener noreferrer";
+          btnQuiero.textContent = "La quiero";
+          const precioTxt = typeof trabajo.precio === "number" ? `${trabajo.precio} €` : "";
+          const mensaje = precioTxt
+            ? `¡Hola! Me interesa la obra «${trabajo.titulo}» (${precioTxt}). ¿Sigue disponible?`
+            : `¡Hola! Me interesa la obra «${trabajo.titulo}». ¿Sigue disponible?`;
+          btnQuiero.href = construirEnlaceWa(mensaje);
+          ventaEl.appendChild(btnQuiero);
+        } else if (trabajo.estado === "vendida") {
+          ventaEl.hidden = false;
+          const etiquetaVendida = document.createElement("span");
+          etiquetaVendida.className = "trabajo-vendida";
+          etiquetaVendida.textContent = "Vendida";
+          ventaEl.appendChild(etiquetaVendida);
+        } else {
+          ventaEl.hidden = true;
+        }
+      };
+
+      actualizarVenta(fotosPlanas[0].trabajo);
+
       cuerpo.appendChild(catSpan);
       cuerpo.appendChild(tituloEl);
       cuerpo.appendChild(descEl);
+      cuerpo.appendChild(ventaEl);
 
       // ── Actualización al pasar de foto ──
       let contadorEl = null;
@@ -318,6 +356,7 @@
         mostrarMedia(foto);
         tituloEl.textContent = foto.trabajo.titulo;
         descEl.textContent = foto.trabajo.descripcion;
+        actualizarVenta(foto.trabajo);
         if (contadorEl) contadorEl.textContent = `${fotoIndexActual + 1} / ${numFotos}`;
       };
 
